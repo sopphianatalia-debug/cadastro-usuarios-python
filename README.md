@@ -31,7 +31,7 @@ Durante o desenvolvimento deste projeto, foram aplicados conceitos como:
 -> Como executar: 
 
 # Clone o repositório
-git clone obs: falta o link 
+git clone: https://github.com/sopphianatalia-debug/cadastro-usuarios-python
 
 
 # Acesse a pasta 
